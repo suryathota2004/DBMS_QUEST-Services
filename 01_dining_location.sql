@@ -1,0 +1,8 @@
+USE campus_dining;
+
+CREATE TABLE DINING_LOCATION (
+    Location_ID INT PRIMARY KEY,
+    Location_Name VARCHAR(100) NOT NULL
+);
+
+DESCRIBE DINING_LOCATION;

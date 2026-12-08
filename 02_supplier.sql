@@ -1,0 +1,10 @@
+USE campus_dining;
+
+CREATE TABLE SUPPLIER (
+    Supplier_ID INT PRIMARY KEY,
+    Supplier_Name VARCHAR(100) NOT NULL,
+    Phone VARCHAR(25),
+    Email VARCHAR(150)
+);
+
+DESCRIBE SUPPLIER;

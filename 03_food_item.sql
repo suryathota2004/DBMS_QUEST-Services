@@ -1,0 +1,10 @@
+USE campus_dining;
+
+CREATE TABLE FOOD_ITEM (
+    Item_ID INT PRIMARY KEY,
+    Item_Name VARCHAR(100) NOT NULL,
+    Category VARCHAR(50) NOT NULL,
+    Unit VARCHAR(20) NOT NULL
+);
+
+DESCRIBE FOOD_ITEM;
